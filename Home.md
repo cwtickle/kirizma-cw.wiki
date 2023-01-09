@@ -4,6 +4,8 @@
 - リズムに合わせて左右からやってくる"□"に記載している文字（歌詞）を、  
 対応するステップゾーン上で押すキーボードを使ったリズムゲームです。
 
+<img src="https://user-images.githubusercontent.com/44026291/211322214-cec67bc3-eac9-44aa-ac33-6ab60512b803.png" width="60%">
+
 ### 画面の見方・ショートカットキーなど
 - [Dancing☆Onigiri (CW Edition) Wiki](https://github.com/cwtickle/danoniplus/wiki/)の下記のページをご覧ください。
   - [ゲーム画面の説明 / About Game System](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
