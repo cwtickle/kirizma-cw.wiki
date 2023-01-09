@@ -22,7 +22,7 @@
     <!--// 文字コードの指定 //-->
     <meta charset="utf-8">
 
-    <!--// Kirizma (CW Edition)で使用するJavascriptファイル。下記は必須。 //-->
+    <!--// キリズマで使用するJavascriptファイル。下記は必須。 //-->
     <script src="../js/danoni_main.js"></script>
 
   </head>
