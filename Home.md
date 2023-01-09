@@ -9,6 +9,14 @@
   - [ゲーム画面の説明 / About Game System](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
   - [ゲーム内で使用できるショートカット / Shortcut](https://github.com/cwtickle/danoniplus/wiki/Shortcut)
 
+### キリズマ独自の機能
+<img src="https://user-images.githubusercontent.com/44026291/211320664-dfe56880-b3ff-42c6-876c-7ac008b9b8cb.png" width="60%">
+
+|機能名|概要|
+|----|----|
+|Special|`ON`にすると、ローマ字に対応する仮名（かな文字モードの場合は逆）をノーツに併記します。<br>デフォルトは`OFF`（ローマ字もしくは仮名のみ表記）です。|
+|Charactor Convert|ローマ字モードのみ。ボタンをクリックすると、一部の文字を置き換えます。<br>対応する組は 「J > Z」,「C > T」,「F > H」,「R > L」の4組です。|
+
 ## How to make / 譜面作成方法
 - 基本的な作り方は Dancing☆Onigiri (CW Edition)の[譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)に準拠します。
 - キリズマでは、Dancing☆Onigiri (CW Edition)のカスタムキー定義を利用することで譜面を作成します。
