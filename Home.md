@@ -15,7 +15,7 @@
 |機能名|概要|
 |----|----|
 |Special|`ON`にすると、ローマ字に対応する仮名（かな文字モードの場合は逆）をノーツに併記します。デフォルトは`OFF`（ローマ字もしくは仮名のみ表記）です。|
-|Charactor Convert|ローマ字モードのみ。ボタンをクリックすると、一部の文字を置き換えます。<br>対応する組は 「J > Z」,「C > T」,「F > H」,「R > L」の4組です。|
+|Character Convert|ローマ字モードのみ。ボタンをクリックすると、一部の文字を置き換えます。<br>対応する組は 「J > Z」,「C > T」,「F > H」,「R > L」の4組です。|
 
 ## How to make / 譜面作成方法
 - 基本的な作り方は Dancing☆Onigiri (CW Edition)の[譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)に準拠します。
