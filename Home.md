@@ -1,6 +1,6 @@
 # Kirizma / キリズマ
 
-## プレイ方法 / How to Play
+## How to play / プレイ方法 
 - リズムに合わせて左右からやってくる"□"に記載している文字（歌詞）を、  
 対応するステップゾーン上で押すキーボードを使ったリズムゲームです。
 
@@ -9,7 +9,7 @@
   - [ゲーム画面の説明 / About Game System](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
   - [ゲーム内で使用できるショートカット / Shortcut](https://github.com/cwtickle/danoniplus/wiki/Shortcut)
 
-## 譜面作成方法 / How to make
+## How to make / 譜面作成方法
 - 基本的な作り方は Dancing☆Onigiri (CW Edition)の[譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)に準拠します。
 - キリズマでは、Dancing☆Onigiri (CW Edition)のカスタムキー定義を利用することで譜面を作成します。
 - 各種初期設定については[譜面ヘッダー仕様](https://github.com/cwtickle/danoniplus/wiki/dos_header)をご覧ください。
