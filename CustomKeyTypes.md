@@ -64,6 +64,7 @@
 
 ### 73k (かな文字+アルファベット)
 - 便宜上、47kとして表記するようにしています。
+- アルファベットと被るため、あ～おのみ別の変数を割り当てています。
 ```
 |keyName73k=47k|
 |chara73k=keyAA,keyII,keyUU,keyEE,keyOO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,space|
@@ -79,6 +80,7 @@
 
 ### 83k (かな文字+アルファベット+数字)
 - 便宜上、47kとして表記するようにしています。
+- アルファベットと被るため、あ～おのみ別の変数を割り当てています。
 ```
 |keyName83k=47k|
 |chara83k=keyAA,keyII,keyUU,keyEE,keyOO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,keyZERO,keyONE,keyTWO,keyTHREE,keyFOUR,keyFIVE,keySIX,keySEVEN,keyEIGHT,keyNINE,space|
@@ -93,7 +95,7 @@
 ```
 
 ## キリズマ+ダンおに
-### 31k (ローマ字 + 5key)
+### 31k (ローマ字+5key)
 ```
 |chara31k=keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,left,down,up,right,space$keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,space,left,down,up,right|
 |color31k=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,3$0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,2,2,2|
@@ -106,7 +108,22 @@
 |minWidth31k=750|
 ```
 
-### 51k (かな文字 + 5key)
+### 41k (ローマ字+数字+5key)
+- 便宜上、31kとして表記するようにしています。
+```
+|keyName41k=31k|
+|chara41k=keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,keyZERO,keyONE,keyTWO,keyTHREE,keyFOUR,keyFIVE,keySIX,keySEVEN,keyEIGHT,keyNINE,left,down,up,right,space$keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,keyZERO,keyONE,keyTWO,keyTHREE,keyFOUR,keyFIVE,keySIX,keySEVEN,keyEIGHT,keyNINE,space,left,down,up,right|
+|color41k=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,3$0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,2,2,2|
+|shuffle41k=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,2,2,2,2,3$0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,3,2,2,2,2|
+|stepRtn41k=c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,0,-90,90,180,onigiri$c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,onigiri,0,-90,90,180|
+|pos41k=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40|
+|keyCtrl41k=65/0,66/0,67/0,68/0,69/0,70/0,71/0,72/0,73/0,74/0,75/0,76/0,77/0,78/0,79/0,80/0,81/0,82/0,83/0,84/0,85/0,86/0,87/0,88/0,89/0,90/0,48/96,49/97,50/98,51/99,52/100,53/101,54/102,55/103,56/104,57/105,37/0,40/0,38/0,39/0,32/0$65/0,66/0,67/0,68/0,69/0,70/0,71/0,72/0,73/0,74/0,75/0,76/0,77/0,78/0,79/0,80/0,81/0,82/0,83/0,84/0,85/0,86/0,87/0,88/0,89/0,90/0,48/96,49/97,50/98,51/99,52/100,53/101,54/102,55/103,56/104,57/105,32/0,37/0,40/0,38/0,39/0|
+|div41k=36$36|
+|scale41k=0.9$0.9|
+|minWidth41k=750|
+```
+
+### 51k (かな文字+5key)
 ```
 |chara51k=keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,left,down,up,right,space$keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,space,left,down,up,right|
 |color51k=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,3$0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,2,2,2|
@@ -117,4 +134,19 @@
 |div51k=46$51|
 |scale51k=0.9$0.9|
 |minWidth51k=750|
+```
+
+### 61k (かな文字+数字+5key)
+- 便宜上、51kとして表記するようにしています。
+```
+|keyName61k=51k|
+|chara61k=keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,keyZERO,keyONE,keyTWO,keyTHREE,keyFOUR,keyFIVE,keySIX,keySEVEN,keyEIGHT,keyNINE,left,down,up,right,space$keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,keyZERO,keyONE,keyTWO,keyTHREE,keyFOUR,keyFIVE,keySIX,keySEVEN,keyEIGHT,keyNINE,space,left,down,up,right|
+|color61k=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,3$0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,2,2,2|
+|shuffle61k=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,2,2,2,2,3$0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,3,2,2,2,2|
+|stepRtn61k=c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,0,-90,90,180,onigiri$c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,onigiri,0,-90,90,180|
+|pos61k=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,6|
+|keyCtrl61k=51/0,69/0,52/0,53/0,54/0,84/0,71/0,72/0,186/0,66/0,88/0,68/0,82/0,80/0,67/0,81/0,65/0,90/0,87/0,83/0,85/0,73/0,49/0,188/0,75/0,70/0,86/0,50/0,222/0,189/0,74/0,78/0,221/0,191/0,77/0,55/0,56/0,57/0,79/0,76/0,190/0,187/0,226/0,48/0,48/0,89/0,48/96,49/97,50/98,51/99,52/100,53/101,54/102,55/103,56/104,57/105,37/0,40/0,38/0,39/0,32/0$51/0,69/0,52/0,53/0,54/0,84/0,71/0,72/0,186/0,66/0,88/0,68/0,82/0,80/0,67/0,81/0,65/0,90/0,87/0,83/0,85/0,73/0,49/0,188/0,75/0,70/0,86/0,50/0,222/0,189/0,74/0,78/0,221/0,191/0,77/0,55/0,56/0,57/0,79/0,76/0,190/0,187/0,226/0,48/0,48/0,89/0,48/96,49/97,50/98,51/99,52/100,53/101,54/102,55/103,56/104,57/105,32/0,37/0,40/0,38/0,39/0|
+|div61k=56$56|
+|scale61k=0.9$0.9|
+|minWidth61k=750|
 ```
