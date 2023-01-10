@@ -2,7 +2,7 @@
 - キリズマ定義用のカスタムキーテンプレートです。
 - `keyExtraList`については必要キー数分定義してください。例）|keyExtraList=27k,31k,47k,51k|
 
-## キリズマ
+## キリズマ (ローマ字モード)
 ### 27k (ローマ字)
 ```
 |chara27k=keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,space|
@@ -32,6 +32,7 @@
 |minWidth37k=750|
 ```
 
+## キリズマ (かな文字モード)
 ### 47k (かな文字)
 ```
 |chara47k=keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,space|
@@ -94,7 +95,7 @@
 |minWidth83k=750|
 ```
 
-## キリズマ+ダンおに
+## キリズマ (ローマ字モード)+ダンおに
 ### 31k (ローマ字+5key)
 ```
 |chara31k=keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,left,down,up,right,space$keyA,keyB,keyC,keyD,keyE,keyF,keyG,keyH,keyI,keyJ,keyK,keyL,keyM,keyN,keyO,keyP,keyQ,keyR,keyS,keyT,keyU,keyV,keyW,keyX,keyY,keyZ,space,left,down,up,right|
@@ -123,6 +124,7 @@
 |minWidth41k=750|
 ```
 
+## キリズマ (かな文字モード)+ダンおに
 ### 51k (かな文字+5key)
 ```
 |chara51k=keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,left,down,up,right,space$keyA,keyI,keyU,keyE,keyO,keyKA,keyKI,keyKU,keyKE,keyKO,keySA,keySI,keySU,keySE,keySO,keyTA,keyTI,keyTU,keyTE,keyTO,keyNA,keyNI,keyNU,keyNE,keyNO,keyHA,keyHI,keyHU,keyHE,keyHO,keyMA,keyMI,keyMU,keyME,keyMO,keyYA,keyYU,keyYO,keyRA,keyRI,keyRU,keyRE,keyRO,keyWA,keyWO,keyNN,space,left,down,up,right|
