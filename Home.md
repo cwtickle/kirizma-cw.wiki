@@ -22,6 +22,7 @@
 ## How to make / 譜面作成方法
 - 基本的な作り方は Dancing☆Onigiri (CW Edition)の[譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)に準拠します。
 - キリズマでは、Dancing☆Onigiri (CW Edition)のカスタムキー定義を利用することで譜面を作成します。
+- 現状では、ローカルサーバーを用意する必要があります。詳細は[こちら](https://github.com/cwtickle/danoniplus/wiki/HowToLocalPlay)をご覧ください。
 - 各種初期設定については[譜面ヘッダー仕様](https://github.com/cwtickle/danoniplus/wiki/dos_header)をご覧ください。
 - 譜面作成は [キリズマ譜面データ変換機](https://github.com/suzme/kirizma-converter)、歌詞表示は [キリズマ歌詞表示作成ツール](https://github.com/prlg25/kirizma_lyric) が便利です。
 
