@@ -63,6 +63,7 @@
 |customcss=kstyle.css|
 |customjs=kstyle.js|
 |frzShadowColor=#ffffffcc| <- キリズマでフリーズアロー（スペース）を使用する場合のみ指定
+|shuffleUse=group| <- キリズマでフリーズアロー（スペース）を使用する場合のみ指定
 
 <!--//
   キリズマ譜面エリア
