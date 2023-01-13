@@ -14,4 +14,4 @@
 |[色変化](https://github.com/cwtickle/danoniplus/wiki/dos-e0002-colorData)|color_data<br>acolor_data|:heavy_check_mark:|制限なく利用可能です。|
 |[歌詞表示](https://github.com/cwtickle/danoniplus/wiki/dos-e0003-wordData)|word_data|:heavy_check_mark:|制限なく利用可能です。|
 |[背景・マスクモーション](https://github.com/cwtickle/danoniplus/wiki/dos-e0004-animationData)|back_data<br>mask_data|:heavy_check_mark:|制限なく利用可能です。|
-|[矢印モーション](https://github.com/cwtickle/danoniplus/wiki/dos-e0005-motionData)|arrowMotion_data|:x:|Kirizma (CW Edition)で使用するため、使用できません。|
+|[矢印モーション](https://github.com/cwtickle/danoniplus/wiki/dos-e0005-motionData)|arrowMotion_data<br>frzMotion_data|:x:|Kirizma (CW Edition)で使用するため、使用できません。|
