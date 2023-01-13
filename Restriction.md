@@ -2,6 +2,12 @@
 - Kirizma (CW Edition) では、 Dancing☆Onigiri (CW Edition) における[矢印モーション](https://github.com/cwtickle/danoniplus/wiki/dos-e0005-motionData)を利用しています。
 - このため、機能上いくつか使用できる機能に制限があります。
 
+## 初期設定における制限
+- カスタムキー定義時、以下の条件を満たす必要があります。  
+Kirizma (CW Edition)のカスタムjs中でキリズマ部分を判断するために使用しているためです。
+    - キリズマ部分の`colorX_Y`の値は`0`にする。
+    - キリズマ部分の利用オブジェクトは`c.svg`を使用する。（stepRtnXにて`c`を指定）
+
 ## 設定（オプション）における制限
 - DisplayオプションのArrowEffect は使用できません。
 
