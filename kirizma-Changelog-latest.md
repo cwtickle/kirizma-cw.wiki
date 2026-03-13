@@ -16,7 +16,7 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js/lib | danoni_localBinary.js | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.4.1/danoni_localBinary.js) | [v1.5.1](./kirizma-Changelog-v1#v151-2023-01-11) |
+| /js/lib | danoni_localBinary.js | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/danoni_localBinary.js) | [v1.5.1](./kirizma-Changelog-v1#v151-2023-01-11) |
 | /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
 
 </details>
