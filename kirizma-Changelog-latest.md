@@ -94,4 +94,48 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.1.2...v2.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.0/js/kstyle.js)
 
+## v2.1.2 ([2025-02-08](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.2...release#files_bucket)
+
+- 🛠️ addTransform関数が未定義の場合でも処理されるよう変更 ( PR [#7](https://github.com/cwtickle/kirizma-cw/pull/7) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.1.1...v2.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.2.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.1.2/js/kstyle.js)
+
+## v2.1.1 ([2025-02-06](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.1...release#files_bucket)
+
+- 🛠️ addTransform関数を適用 ( PR [#6](https://github.com/cwtickle/kirizma-cw/pull/6) )
+- 🛠️ Charactor Convertのボタンについてショートカット実装 ( PR [#6](https://github.com/cwtickle/kirizma-cw/pull/6) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.1.0...v2.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.1.1/js/kstyle.js)
+
+## v2.1.0 ([2025-02-03](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.0...release#files_bucket)
+
+- 🛠️ キリズマのArrowEffect利用停止、Effect機能制限の撤廃 ( PR [#5](https://github.com/cwtickle/kirizma-cw/pull/5) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.0.0...v2.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.1.0/js/kstyle.js)
+
+## v2.0.0 ([2025-02-02](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.0.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.0.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.0.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.0.0...release#files_bucket)
+
+- ⭐ 本体v39対応 ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
+- ⭐ ダンおに付属モードの復活、判定位置制限の撤廃 ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
+- 🛠️ キリズマに関するカスタムキー定義を標準実装 ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
+- 🐞 **C)** 矢印（影）について、画像間違いのため差し替え <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v1.5.1...v2.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.0.0/js/kstyle.js)
+
 | **v2** | [**v1 ->**](./kirizma-Changelog-v1)  
