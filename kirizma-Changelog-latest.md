@@ -136,6 +136,6 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v1.5.1...v2.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.0.0/js/kstyle.js)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.0.0/js/kstyle.js)[🔴](https://github.com/cwtickle/kirizma-cw/blob/v2.0.0/js/kstyle.css)
 
 | **v2** | [**v1 ->**](./kirizma-Changelog-v1)  
