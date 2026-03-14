@@ -38,4 +38,12 @@
 > / ↕️ **Diffs** / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.4)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.4.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v1.4.1/js/kstyle.js)[🔴](https://github.com/cwtickle/kirizma-cw/blob/v1.4.1/css/kstyle.css)
 
+## v1.3.2 (2022-09-24)
+
+- ⭐ キリズマの流れる速度をダンおにと同じ速度に変更
+- ⭐ Motionオプション、速度変化（全体、個別）を使用できるように変更
+- ⭐ AppearanceのHidden/Suddenが縦側に適用されるように変更
+- ⭐ Reverseで流れる方向が反転するように変更。27k/47kに限りSplit (キーボードの中心を境にスクロールが反転)が使用可
+- ⭐ ローマ字モードに限り、Displayオプションで文字の一部コンバートが可能な機能（Character Convert）を追加
+
 [**<- v2**](./kirizma-Changelog-latest) | **v1** | 
