@@ -44,7 +44,7 @@
 - ⭐ Motionオプション、速度変化（全体、個別）を使用できるように変更
 - ⭐ AppearanceのHidden/Suddenが縦側に適用されるように変更
 - ⭐ Reverseで流れる方向が反転するように変更。  
-　　　27k/47kに限りSplit (キーボードの中心を境にスクロールが反転)が使用可
+　27k/47kに限りSplit (キーボードの中心を境にスクロールが反転)が使用可
 - ⭐ ローマ字モードに限り、Displayオプションで文字の一部コンバートが可能な機能（Character Convert）を追加
 
 [**<- v2**](./kirizma-Changelog-latest) | **v1** | 
