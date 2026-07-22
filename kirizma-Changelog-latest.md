@@ -14,8 +14,8 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /css      | kstyle.css          | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.0.0/kstyle.css)          | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
-| /img/kirizma | arrowShadow.svg   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.0.0/arrowShadow.svg)    | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
+| /css      | kstyle.css          | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.0.0/kstyle.css)          | [v2.0.0](./kirizma-Changelog-v2#v200-2025-02-02) |
+| /img/kirizma | arrowShadow.svg   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.0.0/arrowShadow.svg)    | [v2.0.0](./kirizma-Changelog-v2#v200-2025-02-02) |
 | /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
 
 </details>
