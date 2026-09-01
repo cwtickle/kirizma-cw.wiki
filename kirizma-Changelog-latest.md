@@ -27,7 +27,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v4.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v4.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v4.0.0/main?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v4.0.0...main#files_bucket)
 
-- ⭐ Regarding coexistence with non-Kirizma systems, the method has been changed to use `registerKeyFamily` (compatible with v50 of the main program). ( PR [#23](https://github.com/cwtickle/kirizma-cw/pull/23) )
+- ⭐ キリズマ以外の共存について、registerKeyFamilyを使った方法に変更（本体v50対応）( PR [#23](https://github.com/cwtickle/kirizma-cw/pull/23) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v4.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v3.0.5...v4.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
