@@ -1,7 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/kirizma-Changelog-v3) | Japanese**
 
 [**<- v4**](./kirizma-Changelog-latest) | **v3** | [**v2 ->**](./kirizma-Changelog-v2)  
-(**🔖 [5 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av3)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av3)** )
 
 ## 🔃 Files changed (v3)
 
